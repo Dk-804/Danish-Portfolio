@@ -1,0 +1,78 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #89f7fe, #66a6ff);
+  margin: 0;
+  color: #222;
+}
+
+header {
+  text-align: center;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  padding: 50px 20px;
+  border-bottom-left-radius: 40px;
+  border-bottom-right-radius: 40px;
+}
+
+h1 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+}
+
+h2 {
+  color: #333;
+  border-left: 6px solid #764ba2;
+  padding-left: 10px;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+}
+
+section {
+  background: white;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  width: 85%;
+}
+
+.skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skills-grid span {
+  background: #764ba2;
+  color: white;
+  padding: 8px 15px;
+  border-radius: 15px;
+  font-size: 0.9em;
+  transition: 0.3s;
+}
+
+.skills-grid span:hover {
+  background: #667eea;
+  transform: scale(1.1);
+}
+
+.card {
+  background: #f9f9f9;
+  padding: 15px;
+  border-left: 4px solid #764ba2;
+  margin-bottom: 10px;
+  border-radius: 10px;
+}
+
+footer {
+  text-align: center;
+  background: #764ba2;
+  color: white;
+  padding: 20px;
+  margin-top: 30px;
+  border-top-left-radius: 40px;
+  border-top-right-radius: 40px;
+}
